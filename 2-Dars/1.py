@@ -1,1 +1,1 @@
-print("Aaaaaaaaa")
+print(1)
